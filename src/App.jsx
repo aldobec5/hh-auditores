@@ -1,4 +1,7 @@
 import { useEffect } from "react";
+import Personas from "./components/Personas";
+
+
 
 export default function App() {
   useEffect(() => {
@@ -201,6 +204,13 @@ export default function App() {
           </div>
         </div>
       </section>
+
+
+
+<Personas />
+
+
+
 
       {/* Equipo */}
       <section id="equipo" className="py-24 bg-background">

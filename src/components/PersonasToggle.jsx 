@@ -1,0 +1,94 @@
+import { useState } from "react";
+
+export default function PersonasToggle() {
+  const [active, setActive] = useState("morales");
+
+  return (
+    <section id="personas" className="py-24 bg-white">
+      <div className="max-w-6xl mx-auto px-6 text-center">
+        <h3 className="text-3xl font-bold text-primary mb-12">
+          Tipos de Contribuyentes
+        </h3>
+
+        {/* Toggle buttons */}
+        <div className="flex justify-center gap-4 mb-12">
+          <button
+            onClick={() => setActive("morales")}
+            className={`px-8 py-3 rounded-full font-semibold transition-all ${
+              active === "morales"
+                ? "bg-primary text-white shadow-lg scale-105"
+                : "bg-gray-100 text-gray-700 hover:bg-gray-200"
+            }`}
+          >
+            Personas Morales
+          </button>
+          <button
+            onClick={() => setActive("fisicas")}
+            className={`px-8 py-3 rounded-full font-semibold transition-all ${
+              active === "fisicas"
+                ? "bg-primary text-white shadow-lg scale-105"
+                : "bg-gray-100 text-gray-700 hover:bg-gray-200"
+            }`}
+          >
+            Personas Físicas
+          </button>
+        </div>
+
+        {/* Contenido dinámico */}
+        <div className="grid md:grid-cols-2 gap-10 items-center">
+          {/* Imagen */}
+          <div className="w-full h-[380px] rounded-2xl overflow-hidden shadow-lg">
+            {active === "morales" ? (
+              <img
+                src="/assets10.png"
+                alt="Personas Morales"
+                className="w-full h-full object-cover"
+              />
+            ) : (
+              <img
+                src="/assets11.png"
+                alt="Personas Físicas"
+                className="w-full h-full object-cover"
+              />
+            )}
+          </div>
+
+          {/* Lista */}
+          <div className="text-left">
+            {active === "morales" ? (
+              <>
+                <h4 className="text-2xl font-semibold text-primary mb-4">
+                  Personas Morales
+                </h4>
+                <ul className="space-y-2 text-gray-700 text-lg">
+                  <li>🏗️ Constructoras</li>
+                  <li>* Presentación de SIROC</li>
+                  <li>🏢 Inmobiliarias</li>
+                  <li>💼 Prestadoras de servicios</li>
+                  <li>* REPSE</li>
+                  <li>* ICSOE</li>
+                  <li>* SISUB</li>
+                  <li>🛒 Comercializadoras</li>
+                  <li>⛽ Gasolineras</li>
+                </ul>
+              </>
+            ) : (
+              <>
+                <h4 className="text-2xl font-semibold text-primary mb-4">
+                  Personas Físicas
+                </h4>
+                <ul className="space-y-2 text-gray-700 text-lg">
+                  <li>📊 RESICO</li>
+                  <li>🏠 Arrendamiento</li>
+                  <li>🧾 Servicios Profesionales</li>
+                  <li>🏗️ Actividades Empresariales</li>
+                  <li>💻 Plataformas Digitales</li>
+                </ul>
+              </>
+            )}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
