@@ -223,15 +223,11 @@ export default function App() {
           </p>
           <div className="flex flex-wrap justify-center gap-8">
             <div className="bg-white p-6 rounded-xl shadow w-64">
-              <img src="/team1.jpg" alt="Auditor" className="rounded-lg mb-4" />
-              <h4 className="text-lg font-semibold text-primary">Héctor Hernández</h4>
+              <img src="/team1.jpg" alt="Socio Director" className="rounded-lg mb-4" />
+              <h4 className="text-lg font-semibold text-primary">Enrique Hernández</h4>
               <p className="text-sm text-gray-500">Socio Director</p>
             </div>
-            <div className="bg-white p-6 rounded-xl shadow w-64">
-              <img src="/team2.jpg" alt="Consultora" className="rounded-lg mb-4" />
-              <h4 className="text-lg font-semibold text-primary">Karla Hinojosa</h4>
-              <p className="text-sm text-gray-500">Socio Director</p>
-            </div>
+            
           </div>
         </div>
       </section>
@@ -395,7 +391,7 @@ export default function App() {
 
       {/* WhatsApp */}
       <a
-        href="https://wa.me/5561191108?text=Hola%20👋%20quisiera%20agendar%20una%20sesión%20informativa%20contable."
+        href="https://wa.me/+5215561191108?text=Hola%20👋%20quisiera%20agendar%20una%20sesión%20informativa%20contable."
         target="_blank"
         rel="noopener noreferrer"
         className="fixed bottom-6 right-24 z-50 bg-[#25D366] w-16 h-16 rounded-full flex items-center justify-center shadow-[0_4px_10px_rgba(0,0,0,0.2)] hover:scale-110 hover:shadow-[0_6px_20px_rgba(0,0,0,0.25)] transition-all duration-300 ease-out"
